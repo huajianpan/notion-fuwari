@@ -1,6 +1,6 @@
 ---
 title: '无需root+无VPS！安卓手机秒变AI服务器，Termux+OpenClaw教程'
-published: 2026-12-01T06:25:53.992Z
+published: 2026-12-02T13:34:35.460Z
 description: '谁能想到，我们每天揣在兜里的安卓手机，居然能跳出“通讯工具”的局限，变身一台能跑Gemini模型、连WhatsApp的AI自动化网关？不用花钱租VPS，不用冒险给手机root，甚至不用复杂的专业知识，只要一个Termux软件，就能轻松实现。'
 image: ''
 tags: []
@@ -321,7 +321,7 @@ cat /root/.openclaw/openclaw.json | grep "token"
 # 浏览器登录管理
 
 
-获取令牌后，打开手机或电脑浏览器，输入“[http://localhost:18789”，当提示需要身份验证时，粘贴获取到的网关令牌，即可登录OpenClaw管理界面，进行后续的AI自动化配置。](http://localhost/:18789”，当提示需要身份验证时，粘贴获取到的网关令牌，即可登录OpenClaw管理界面，进行后续的AI自动化配置。)
+获取令牌后，打开手机或电脑浏览器，输入“[http://localhost:18789”，当提示需要身份验证时，粘贴获取到的网关令牌，即可登录OpenClaw管理界面，进行后续的AI自动化配置。](/)
 
 
 # 三、手机变AI服务器，优势突出但也有局限
